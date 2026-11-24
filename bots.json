@@ -143,21 +143,58 @@
    "name": "Люсьен",
    "short": "Наследник одного из древнейших родов империи приехал на смотрины. Невеста опускает глаза и молчит. А он смотрит на неё так, будто они уже встречались…",
    "full": "Старший сын герцога Эйвери, будущий глава одного из богатейших домов Вельмара. Его семья приехала в дом графа Морвена, чтобы присмотреться к невесте.\n\nВсё идёт как положено: поклоны, светские разговоры, скромная девушка в корсете, которая говорит, только когда её спрашивают. Но Люсьен почему-то не может перестать улыбаться.\n\nКажется, он знает о будущей невесте то, чего не знают даже её родители.",
-   "status": "soon",
-   "tags": [
-    "от врагов к любви",
-    "тайна",
-    "юмор"
-   ],
-   "postUrl": "",
-   "added": "2026-11-10",
-   "img": "img/blucien1.jpg",
-   "imgData": "",
    "genres": [
     "medieval"
    ],
-   "links": [],
-   "hero": "playful"
+   "races": [],
+   "status": "live",
+   "tags": [
+    "от врагов к любви",
+    "юмор",
+    "тайна"
+   ],
+   "links": [
+    {
+     "platform": "Character.AI",
+     "url": "https://share.character.ai/Wv9R/3yyzj359"
+    },
+    {
+     "platform": "Janitor AI",
+     "url": "https://janitorai.com/ru/characters/67ea4f26-bcb6-40d3-8421-b0463cd133fb_character-lucien"
+    },
+    {
+     "platform": "Moescape",
+     "url": "https://moescape.ai/tavern/characters/7ec3b0c4-c976-4421-a02b-590f995718dd"
+    },
+    {
+     "platform": "Xoul",
+     "url": "https://xoul.ai/xoul/LucienLucien.xo"
+    },
+    {
+     "platform": "HiWaifu",
+     "url": "https://www.hiwaifu.com/share/26610404"
+    },
+    {
+     "platform": "SeaSoul",
+     "url": "https://www.seasoul.ai/character-chat?characterId=dc27rste878c739ob6l0"
+    },
+    {
+     "platform": "DokiChat",
+     "url": "https://www.dokichat.club/ru/role/01a2098d-d52a-7ecd-8ff7-20a91d8d27de?isShare=true"
+    },
+    {
+     "platform": "Lizlis",
+     "url": "https://lizlis.ai/app/ru/story/b31e10d8-6b53-5a96-a25c-6b5360dcf66a"
+    },
+    {
+     "platform": "TalaForge",
+     "url": "https://t.me/talaforge_bot?start=charlink_PgLqWKBh-4D3j2Zj&ref=Q9vnjYsxNjIy"
+    }
+   ],
+   "postUrl": "https://t.me/Ksyu0102bots/285",
+   "added": "2026-11-10",
+   "img": "img/blucien1.jpg",
+   "imgData": ""
   },
   {
    "id": "bleir1",

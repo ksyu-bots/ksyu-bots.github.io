@@ -6601,15 +6601,56 @@
    "races": [
     "оборотни"
    ],
-   "status": "soon",
+   "status": "live",
    "tags": [
     "от врагов к любви",
     "слоуберн",
     "забота",
     "тайна"
    ],
-   "links": [],
-   "postUrl": "",
+   "links": [
+    {
+     "platform": "Character.AI",
+     "url": "https://share.character.ai/Wv9R/zhydqw4y"
+    },
+    {
+     "platform": "Janitor AI",
+     "url": "https://janitorai.com/ru/characters/7266ceaf-91e0-4772-a62c-bb02c638179b_character-kuzunoha-reiji"
+    },
+    {
+     "platform": "Xoul",
+     "url": "https://xoul.ai/xoul/RyujiKuzunohaReijiRyuji.xo"
+    },
+    {
+     "platform": "Moescape",
+     "url": "https://moescape.ai/tavern/characters/605333d2-0ea9-421d-8665-c493b9bceae9"
+    },
+    {
+     "platform": "HiWaifu",
+     "url": "https://www.hiwaifu.com/share/26511577"
+    },
+    {
+     "platform": "DokiChat",
+     "url": "https://www.dokichat.club/ru/role/01a1fe25-f348-7566-b86b-8e7cf71c793f?isShare=true"
+    },
+    {
+     "platform": "Lizlis",
+     "url": "https://lizlis.ai/app/ru/story/db5abbf0-ac63-50c8-8482-6d249ce02a22"
+    },
+    {
+     "platform": "SeaSoul",
+     "url": "https://www.seasoul.ai/character-chat?characterId=dc0pac5e878c73bqupj0"
+    },
+    {
+     "platform": "Chai",
+     "url": "https://web.chai-research.com/chat/_bot_ce2d35b3-937d-46e7-b5c9-eb2f95877f2f"
+    },
+    {
+     "platform": "TalaForge",
+     "url": "https://t.me/talaforge_bot?start=charlink_cGgIl4BIETLPEwSR&ref=Q9vnjYsxNjIy"
+    }
+   ],
+   "postUrl": "https://t.me/Ksyu0102bots/282",
    "added": "2026-11-19",
    "img": "img/bmwnqt458-mwnqt4ai.jpg",
    "imgData": ""
